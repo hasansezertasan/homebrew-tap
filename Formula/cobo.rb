@@ -3,8 +3,8 @@ class Cobo < Formula
 
   desc "Generic CLI for fetching boilerplate files from configurable git repositories"
   homepage "https://github.com/hasansezertasan/cobo"
-  url "https://files.pythonhosted.org/packages/da/5a/76607347740528bb5bc85185ded60f437c198eb39f8ef0485a3c93ad3298/cobo-0.6.0.tar.gz"
-  sha256 "faeb6966f386d0b2c10ba18915ee5f4f6f7f0387498031f17f3835279de8b1ab"
+  url "https://files.pythonhosted.org/packages/af/7b/abf7be6bef26718f43685123e3f28a7f36fa3bfe0dbe2e475f3b9327e8e5/cobo-0.6.1.tar.gz"
+  sha256 "f1dfa69b7bfa279e4f34eb8dd80f8c75a65d6a6225e13f0e95412771003d8c21"
   license "MIT"
 
   livecheck do
@@ -15,8 +15,8 @@ class Cobo < Formula
   depends_on "python@3.14"
 
   resource "annotated-doc" do
-    url "https://files.pythonhosted.org/packages/5a/8e/38aa427ed5402449e226975b649c5dc73ccadfefeb95e6aecb8f8ea4b6b6/annotated_doc-0.0.5.tar.gz"
-    sha256 "c7e58ce09192557605d8bbd92836d7e1d520ac9580096042c0bfd197efacf1bb"
+    url "https://files.pythonhosted.org/packages/0b/7d/bdbf3062e5dae31da8b3de1e3269110beb93d268df4a7f6d22b167c6cee0/annotated_doc-0.0.7.tar.gz"
+    sha256 "0a30ef8f5322a4173720ae6712dc9a5e58f5a19868f3f167b4b5778db066c2b5"
   end
 
   resource "gitdb" do
@@ -30,8 +30,8 @@ class Cobo < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/06/ff/7841249c247aa650a76b9ee4bbaeae59370dc8bfd2f6c01f3630c35eb134/markdown_it_py-4.2.0.tar.gz"
-    sha256 "04a21681d6fbb623de53f6f364d352309d4094dd4194040a10fd51833e418d49"
+    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
+    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
   end
 
   resource "mdurl" do
